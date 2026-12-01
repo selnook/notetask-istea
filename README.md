@@ -78,3 +78,11 @@ npx expo run:android
 ```
 
 Esto compila, instala y ejecuta la aplicación directamente en el dispositivo.
+
+----
+
+**Funcion de tests para recuperatorio primer parcial:**
+
+Para el primer parcial hice tres tests, distribuidos en dos archivos. En src/components/TaskItem.test.js se crea una tarea de ejemplo para comprobar que su título se muestre 
+correctamente y que, al presionar el botón Eliminar, se llame a la función de eliminación con el ID correcto. En src/utils/validarFecha.test.js se prueba la función de validarFecha.
+js, utilizando una fecha del año 2100 para comprobar que la reconozca como una fecha futura. Los tres tests se ejecutan mediante el comando npm test.  
